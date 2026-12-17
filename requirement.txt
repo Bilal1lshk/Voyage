@@ -1,0 +1,14 @@
+langgraph
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+langchain
+langchain-groq
+langchain-community
+langchain-tavily
+python-dotenv
+streamlit
+typing
+tavily-python
+psycopg
+fastapi
+uvicorn
